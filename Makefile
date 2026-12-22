@@ -263,6 +263,15 @@ COVERAGE_GATE := --min-executed $(GO_MIN_EXECUTED) \
 	--allow-skip 'require-env VGI_DATABASE_PYTHON_WORKER' \
 	--allow-skip 'require-env VGI_DATABASE_RUST_WORKER' \
 	--allow-skip 'require-env VGI_MALFORMED_BATCH_WORKER' \
+	--allow-skip 'require-env VGI_FAULT_WORKER' \
+	--allow-skip 'require-env VGI_REGRESSION_WORKER' \
+	--allow-skip 'require-env VGI_WRITABLE_STATS_WORKER' \
+	--allow-skip 'require-env VGI_AGG_LIFETIME_WORKER' \
+	--allow-skip 'require-env VGI_BLOB_VENDOR_URL' \
+	--allow-skip 'require-env VGI_EXTERNAL_PROBE_WORKER' \
+	--allow-skip 'require-env VGI_PROTOCOL_RANGE_WORKER' \
+	--allow-skip 'require-env VGI_WORKER_ARGUMENTS_REF' \
+	--allow-skip 'require-env VGI_WORKER_INIT_STATE_REF' \
 	--allow-skip 'require-env VGI_ROWID_CONSTRAINT_WORKER' \
 	$(VGI_ENGINE_EXPECTED_SKIPS)
 
