@@ -18,7 +18,7 @@ cd "$consumer_dir"
 go mod init example.com/vgi-flatbuffers-consumer
 go mod edit -require=github.com/Query-farm/vgi-go@v0.38.0
 go mod edit "-replace=github.com/Query-farm/vgi-go=$sdk_root"
-go mod edit -replace=github.com/google/flatbuffers=github.com/rustyconover/flatbuffers@v25.12.20-0.20261026151427-0acd09bcd1ff+incompatible
+go mod edit -replace=github.com/google/flatbuffers=github.com/Query-farm/flatbuffers@v25.12.20-queryfarm.1+incompatible
 # First prove that stdio/HTTP consumers need only the FlatBuffers replacement.
 go mod tidy
 go test -run TestFlatbuffersVtableObjectSize -count=1 .

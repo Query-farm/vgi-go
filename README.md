@@ -57,10 +57,11 @@ Go does **not** inherit a dependency's `replace` directives. Add this replacemen
 to your application's own `go.mod`, including for stdio and HTTP workers:
 
 ```go
-replace github.com/google/flatbuffers => github.com/rustyconover/flatbuffers v25.12.20-0.20261026151427-0acd09bcd1ff+incompatible
+replace github.com/google/flatbuffers => github.com/Query-farm/flatbuffers v25.12.20-queryfarm.1+incompatible
 ```
 
-This immutable pin is the fix submitted upstream, not a wire-protocol change.
+The [Query Farm release](https://github.com/Query-farm/flatbuffers/releases/tag/v25.12.20-queryfarm.1)
+pins the same commit as the previous personal fork (`0acd09bcd1ff`). The wire protocol is unchanged.
 The default stdio and HTTP transports can use upstream
 `github.com/apache/arrow-go/v18`.
 

@@ -38,6 +38,8 @@ github.com/Query-farm-haybarn/haybarn-go/v2 v2.20001.0-rc.3 h1:2TBHvxDRbEkwCbx3z
 github.com/Query-farm-haybarn/haybarn-go/v2 v2.20001.0-rc.3/go.mod h1:F2lV5H5lMGwDka5h2VwTTZd46IPyOgZHtoBf4qtgD+A=
 github.com/Query-farm/arrow-go/v18 v18.0.0-20260220022719-2d45cbd918a4 h1:hH37wAlNZG3LEfHxwnlE9aMtFqZndL26cHOEP0nhWJ8=
 github.com/Query-farm/arrow-go/v18 v18.0.0-20260220022719-2d45cbd918a4/go.mod h1:IJTMBTlHe7cDOhRh0ioGuEKBl5iTR6xPfl5BN4AgirU=
+github.com/Query-farm/flatbuffers v25.12.20-queryfarm.1+incompatible h1:LyZp7BfWzvS9xf6kr0W8VcoM62hNFYom5Fi6B4auBQI=
+github.com/Query-farm/flatbuffers v25.12.20-queryfarm.1+incompatible/go.mod h1:YoC2+rwywrXEZbeUIwCgcv3lC2f1qfejFPSuhkSPKCc=
 github.com/Query-farm/vgi-rpc-go v0.38.1 h1:45gOh3EusbBxX4sjPVVK5kb3wZ5GdMupHiv0ejNh9gU=
 github.com/Query-farm/vgi-rpc-go v0.38.1/go.mod h1:/7M2bvcmgZ56Cb8qsxlC8AmpNU3s/k2vcmKvxqM778U=
 github.com/Query-farm/vgi-rpc-go/vgirpc/gcs v0.17.1 h1:xVQBxxy3y0alyqi0eCv/Qv2RJFgDfkoPn6+3yZnanYk=
@@ -159,8 +161,6 @@ github.com/pmezard/go-difflib v1.0.1-0.20181226105442-5d4384ee4fb2 h1:Jamvg5psRI
 github.com/pmezard/go-difflib v1.0.1-0.20181226105442-5d4384ee4fb2/go.mod h1:iKH77koFhYxTK1pcRnkKkqfTogsbg7gZNVY4sRDYZ/4=
 github.com/remyoudompheng/bigfft v0.0.0-20230129092748-24d4a6f8daec h1:W09IVJc94icq4NjY3clb7Lk8O1qJ8BdBEF8z0ibU0rE=
 github.com/remyoudompheng/bigfft v0.0.0-20230129092748-24d4a6f8daec/go.mod h1:qqbHyh8v60DhA7CoWK5oRCqLrMHRGoxYCSS9EjAz6Eo=
-github.com/rustyconover/flatbuffers v25.12.20-0.20261026151427-0acd09bcd1ff+incompatible h1:dtCCCEvwIb9AJWtAJYMHwm1w6I/PARtoUgwgpVu4rrY=
-github.com/rustyconover/flatbuffers v25.12.20-0.20261026151427-0acd09bcd1ff+incompatible/go.mod h1:kdNSlB+hMG2PK2KPQov2ZhyccG3Zz3mBhWac08ymdHI=
 github.com/spiffe/go-spiffe/v2 v2.8.1 h1:eXZMLsu+3MLEPJyGJkolqtVrteZfQdUpOWj6LTiDl/E=
 github.com/spiffe/go-spiffe/v2 v2.8.1/go.mod h1:47Q0Q9/AqGha8QLHp+kxpH4Wca7X7EnOtlIJy3mxZ3U=
 github.com/stretchr/testify v1.11.1 h1:7s2iGBzp5EwR7/aIZr8ao5+dra3wiQyKjjFuvgVKu7U=

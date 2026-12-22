@@ -12,7 +12,7 @@ replace github.com/apache/arrow-go/v18 => github.com/Query-farm/arrow-go/v18 v18
 // Required on every transport until google/flatbuffers#9414 is released.
 // The Go builder must compare object sizes when deduplicating vtables.
 // Consumers must add this replacement to their own go.mod; it is not inherited.
-replace github.com/google/flatbuffers => github.com/rustyconover/flatbuffers v25.12.20-0.20261026151427-0acd09bcd1ff+incompatible
+replace github.com/google/flatbuffers => github.com/Query-farm/flatbuffers v25.12.20-queryfarm.1+incompatible
 
 require (
 	github.com/Query-farm-haybarn/haybarn-go/v2 v2.20001.0-rc.3
